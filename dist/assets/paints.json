@@ -1,0 +1,426 @@
+{
+  "multiplier": {
+    "adjacentPairs": [
+      {
+        "condition": "sameSize",
+        "target": "output",
+        "value": 0.5,
+        "unit": "perPair"
+      },
+      {
+        "condition": "samePainter",
+        "target": "levelBoost",
+        "value": 0.5,
+        "unit": "perPair"
+      },
+      {
+        "condition": "sameCentury",
+        "target": "sciencePerIdleWorker",
+        "value": 2,
+        "unit": "perPair"
+      },
+      {
+        "condition": "sameTheme",
+        "target": "builderCapacity",
+        "value": 5,
+        "unit": "perPair"
+      }
+    ],
+    "painterThresholds": [
+      {
+        "painter": "RembrandtVanRijn",
+        "minimum": 3,
+        "normal": {
+          "output": 1
+        },
+        "festival": {
+          "output": 2
+        }
+      },
+      {
+        "painter": "JohannesVermeer",
+        "minimum": 3,
+        "normal": {
+          "output": 1
+        },
+        "festival": {
+          "output": 2
+        }
+      },
+      {
+        "painter": "VincentVanGogh",
+        "minimum": 3,
+        "normal": {
+          "output": 1
+        },
+        "festival": {
+          "output": 2
+        }
+      }
+    ],
+    "diversityThresholds": [
+      {
+        "countType": "painters",
+        "minimum": 5,
+        "normal": {
+          "levelBoost": 1
+        },
+        "festival": {
+          "levelBoost": 2
+        }
+      },
+      {
+        "countType": "themes",
+        "minimum": 5,
+        "normal": {
+          "levelBoost": 1
+        },
+        "festival": {
+          "levelBoost": 2
+        }
+      },
+      {
+        "countType": "masterpieces",
+        "minimum": 5,
+        "normal": {
+          "levelBoost": 1
+        },
+        "festival": {
+          "levelBoost": 2
+        }
+      }
+    ]
+  },
+  "paints": [
+    {
+      "id": "Sunflowers",
+      "name": "GalleryPaintingSunflowers",
+      "width": 3,
+      "height": 4,
+      "painter": "VincentVanGogh",
+      "theme": "StillLife",
+      "year": 1888,
+      "masterpiece": true,
+      "image": "Sunflowers.webp"
+    },
+    {
+      "id": "CafeTerraceAtNight",
+      "name": "GalleryPaintingCafeTerraceAtNight",
+      "width": 4,
+      "height": 5,
+      "painter": "VincentVanGogh",
+      "theme": "LandscapeCityscape",
+      "year": 1888,
+      "masterpiece": true,
+      "image": "CafeTerraceAtNight.webp"
+    },
+    {
+      "id": "TheStarryNight",
+      "name": "GalleryPaintingTheStarryNight",
+      "width": 5,
+      "height": 4,
+      "painter": "VincentVanGogh",
+      "theme": "LandscapeCityscape",
+      "year": 1889,
+      "masterpiece": true,
+      "image": "TheStarryNight.webp"
+    },
+    {
+      "id": "WheatFieldWithCrows",
+      "name": "GalleryPaintingWheatFieldWithCrows",
+      "width": 8,
+      "height": 4,
+      "painter": "VincentVanGogh",
+      "theme": "LandscapeCityscape",
+      "year": 1890,
+      "masterpiece": true,
+      "image": "WheatFieldWithCrows.webp"
+    },
+    {
+      "id": "GirlWithAPearlEarring",
+      "name": "GalleryPaintingGirlWithAPearlEarring",
+      "width": 5,
+      "height": 6,
+      "painter": "JohannesVermeer",
+      "theme": "Portrait",
+      "year": 1665,
+      "masterpiece": true,
+      "image": "GirlWithAPearlEarring.webp"
+    },
+    {
+      "id": "TheMilkmaid",
+      "name": "GalleryPaintingTheMilkmaid",
+      "width": 5,
+      "height": 6,
+      "painter": "JohannesVermeer",
+      "theme": "DomesticScene",
+      "year": 1658,
+      "masterpiece": true,
+      "image": "TheMilkmaid.webp"
+    },
+    {
+      "id": "TheArtOfPainting",
+      "name": "GalleryPaintingTheArtOfPainting",
+      "width": 4,
+      "height": 5,
+      "painter": "JohannesVermeer",
+      "theme": "DomesticScene",
+      "year": 1666,
+      "masterpiece": true,
+      "image": "TheArtOfPainting.webp"
+    },
+    {
+      "id": "TheAnatomyLessonOfDrNicolaesTulp",
+      "name": "GalleryPaintingTheAnatomyLessonOfDrNicolaesTulp",
+      "width": 6,
+      "height": 4,
+      "painter": "RembrandtVanRijn",
+      "theme": "Portrait",
+      "year": 1632,
+      "masterpiece": true,
+      "image": "TheAnatomyLessonOfDrNicolaesTulp.webp"
+    },
+    {
+      "id": "TheJewishBride",
+      "name": "GalleryPaintingTheJewishBride",
+      "width": 7,
+      "height": 5,
+      "painter": "RembrandtVanRijn",
+      "theme": "Portrait",
+      "year": 1667,
+      "masterpiece": true,
+      "image": "TheJewishBride.webp"
+    },
+    {
+      "id": "TheNightWatch",
+      "name": "GalleryPaintingTheNightWatch",
+      "width": 8,
+      "height": 6,
+      "painter": "RembrandtVanRijn",
+      "theme": "Portrait",
+      "year": 1642,
+      "masterpiece": true,
+      "image": "TheNightWatch.webp"
+    },
+    {
+      "id": "TheFeastOfSaintNicholas",
+      "name": "GalleryPaintingTheFeastOfSaintNicholas",
+      "width": 5,
+      "height": 6,
+      "painter": "JanSteen",
+      "theme": "DomesticScene",
+      "year": 1665,
+      "masterpiece": true,
+      "image": "TheFeastOfSaintNicholas.webp"
+    },
+    {
+      "id": "TheMerryFamily",
+      "name": "GalleryPaintingTheMerryFamily",
+      "width": 5,
+      "height": 4,
+      "painter": "JanSteen",
+      "theme": "DomesticScene",
+      "year": 1668,
+      "masterpiece": true,
+      "image": "TheMerryFamily.webp"
+    },
+    {
+      "id": "CompositionWithRedBlueAndYellow",
+      "name": "GalleryPaintingCompositionWithRedBlueAndYellow",
+      "width": 4,
+      "height": 4,
+      "painter": "PietMondrian",
+      "theme": "Abstract",
+      "year": 1930,
+      "masterpiece": true,
+      "image": "CompositionWithRedBlueAndYellow.webp"
+    },
+    {
+      "id": "BroadwayBoogieWoogie",
+      "name": "GalleryPaintingBroadwayBoogieWoogie",
+      "width": 4,
+      "height": 4,
+      "painter": "PietMondrian",
+      "theme": "Abstract",
+      "year": 1943,
+      "masterpiece": true,
+      "image": "BroadwayBoogieWoogie.webp"
+    },
+    {
+      "id": "GrayTree",
+      "name": "GalleryPaintingGrayTree",
+      "width": 4,
+      "height": 3,
+      "painter": "PietMondrian",
+      "theme": "Abstract",
+      "year": 1911,
+      "masterpiece": true,
+      "image": "GrayTree.webp"
+    },
+    {
+      "id": "TheLaughingCavalier",
+      "name": "GalleryPaintingTheLaughingCavalier",
+      "width": 4,
+      "height": 5,
+      "painter": "FransHals",
+      "theme": "Portrait",
+      "year": 1624,
+      "masterpiece": true,
+      "image": "TheLaughingCavalier.webp"
+    },
+    {
+      "id": "TheBanquetOfTheOfficersOfTheStGeorgeMilitiaCompany",
+      "name": "GalleryPaintingTheBanquetOfTheOfficersOfTheStGeorgeMilitiaCompany",
+      "width": 8,
+      "height": 4,
+      "painter": "FransHals",
+      "theme": "Portrait",
+      "year": 1616,
+      "masterpiece": true,
+      "image": "TheBanquetOfTheOfficersOfTheStGeorgeMilitiaCompany.webp"
+    },
+    {
+      "id": "ViewOfHaarlemWithBleachingFields",
+      "name": "GalleryPaintingViewOfHaarlemWithBleachingFields",
+      "width": 4,
+      "height": 5,
+      "painter": "JacobVanRuisdael",
+      "theme": "LandscapeCityscape",
+      "year": 1670,
+      "masterpiece": true,
+      "image": "ViewOfHaarlemWithBleachingFields.webp"
+    },
+    {
+      "id": "WindmillAtWijkBijDuurstede",
+      "name": "GalleryPaintingWindmillAtWijkBijDuurstede",
+      "width": 5,
+      "height": 4,
+      "painter": "JacobVanRuisdael",
+      "theme": "LandscapeCityscape",
+      "year": 1670,
+      "masterpiece": true,
+      "image": "WindmillAtWijkBijDuurstede.webp"
+    },
+    {
+      "id": "TheHuntersInTheSnow",
+      "name": "GalleryPaintingTheHuntersInTheSnow",
+      "width": 6,
+      "height": 4,
+      "painter": "PieterBruegelTheElder",
+      "theme": "LandscapeCityscape",
+      "year": 1565,
+      "masterpiece": true,
+      "image": "TheHuntersInTheSnow.webp"
+    },
+    {
+      "id": "TheLittleStreet",
+      "name": "GalleryPaintingTheLittleStreet",
+      "width": 4,
+      "height": 5,
+      "painter": "JohannesVermeer",
+      "theme": "LandscapeCityscape",
+      "year": 1657,
+      "masterpiece": true,
+      "image": "TheLittleStreet.webp"
+    },
+    {
+      "id": "SelfPortrait",
+      "name": "GalleryPaintingSelfPortrait1889",
+      "width": 5,
+      "height": 6,
+      "painter": "VincentVanGogh",
+      "theme": "Portrait",
+      "year": 1889,
+      "masterpiece": true,
+      "image": "SelfPortrait.webp"
+    },
+    {
+      "id": "ThePotatoEaters",
+      "name": "GalleryPaintingThePotatoEaters",
+      "width": 6,
+      "height": 4,
+      "painter": "VincentVanGogh",
+      "theme": "DomesticScene",
+      "year": 1885,
+      "masterpiece": true,
+      "image": "ThePotatoEaters.webp"
+    },
+    {
+      "id": "GirlInAWhiteKimono",
+      "name": "GalleryPaintingGirlInAWhiteKimono",
+      "width": 4,
+      "height": 4,
+      "painter": "GeorgeHendrikBreitner",
+      "theme": "DomesticScene",
+      "year": 1894,
+      "masterpiece": true,
+      "image": "GirlInAWhiteKimono.webp"
+    },
+    {
+      "id": "StillLifeWithFlowersOnAMarbleSlab",
+      "name": "GalleryPaintingStillLifeWithFlowersOnAMarbleSlab",
+      "width": 4,
+      "height": 5,
+      "painter": "RachelRuysch",
+      "theme": "StillLife",
+      "year": 1716,
+      "masterpiece": true,
+      "image": "StillLifeWithFlowersOnAMarbleSlab.webp"
+    },
+    {
+      "id": "TheCourtyardOfAHouseInDelft",
+      "name": "GalleryPaintingTheCourtyardOfAHouseInDelft",
+      "width": 4,
+      "height": 5,
+      "painter": "PieterDeHooch",
+      "theme": "DomesticScene",
+      "year": 1658,
+      "masterpiece": true,
+      "image": "TheCourtyardOfAHouseInDelft.webp"
+    },
+    {
+      "id": "AMothersDuty",
+      "name": "GalleryPaintingAMothersDuty",
+      "width": 6,
+      "height": 5,
+      "painter": "PieterDeHooch",
+      "theme": "DomesticScene",
+      "year": 1658,
+      "masterpiece": true,
+      "image": "AMothersDuty.webp"
+    },
+    {
+      "id": "TheCryingCrocodileTriesToCatchTheSun",
+      "name": "GalleryPaintingTheCryingCrocodileTriesToCatchTheSun",
+      "width": 3,
+      "height": 4,
+      "painter": "KarelAppel",
+      "theme": "Abstract",
+      "year": 1956,
+      "masterpiece": true,
+      "image": "TheCryingCrocodileTriesToCatchTheSun.webp"
+    },
+    {
+      "id": "TheSingelBridgeAtThePaleisstraatInAmsterdam",
+      "name": "GalleryPaintingTheSingelBridgeAtThePaleisstraatInAmsterdam",
+      "width": 6,
+      "height": 4,
+      "painter": "GeorgeHendrikBreitner",
+      "theme": "LandscapeCityscape",
+      "year": 1898,
+      "masterpiece": true,
+      "image": "TheSingelBridgeAtThePaleisstraatInAmsterdam.webp"
+    },
+    {
+      "id": "WomanHoldingABalance",
+      "name": "GalleryPaintingWomanHoldingABalance",
+      "width": 5,
+      "height": 6,
+      "painter": "JohannesVermeer",
+      "theme": "DomesticScene",
+      "year": 1664,
+      "masterpiece": true,
+      "image": "WomanHoldingABalance.webp"
+    }
+  ]
+}
