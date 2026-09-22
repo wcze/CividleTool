@@ -28,6 +28,7 @@ import buildingsUrl from '@/data/buildings.json?url'
 import buildingsUnlockUrl from '@/data/buildingsUnlock.json?url'
 import civilizationUrl from '@/data/civilization.json?url'
 import pricesUrl from '@/data/prices.json?url&no-inline'
+import paintsUrl from '@/data/paints.json?url&no-inline'
 import { t } from '@/i18n'
 
 const sourceBaseUrl = 'https://raw.githubusercontent.com/fishpondstudio/CivIdle/refs/heads/main'
@@ -37,6 +38,8 @@ const timedBuildingUnlockUrl = `${sourceBaseUrl}/shared/definitions/TimedBuildin
 const cityDefinitionsUrl = `${sourceBaseUrl}/shared/definitions/CityDefinitions.ts`
 const materialDefinitionsUrl = `${sourceBaseUrl}/shared/definitions/MaterialDefinitions.ts`
 const upgradeDefinitionsUrl = `${sourceBaseUrl}/shared/definitions/UpgradeDefinitions.ts`
+const galleryPaintingsUrl = `${sourceBaseUrl}/shared/definitions/GalleryPaintings.ts`
+const galleryPaintingImagesUrl = `${sourceBaseUrl}/src/scripts/ui/GalleryPaintingImages.ts`
 
 const sourceFiles = [
     {
@@ -72,6 +75,14 @@ const sourceFiles = [
             { name: 'TimedBuildingUnlock.ts', url: timedBuildingUnlockUrl },
             { name: 'CityDefinitions.ts', url: cityDefinitionsUrl },
             { name: 'MaterialDefinitions.ts', url: materialDefinitionsUrl }
+        ]
+    },
+    {
+        name: 'paints.json',
+        url: paintsUrl,
+        sources: [
+            { name: 'GalleryPaintings.ts', url: galleryPaintingsUrl },
+            { name: 'GalleryPaintingImages.ts', url: galleryPaintingImagesUrl }
         ]
     }
 ]

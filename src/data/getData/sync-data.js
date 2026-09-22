@@ -12,7 +12,7 @@ const TEMP_DIR = path.join(__dirname, '.temp');
 const NO_UPDATE_EXIT_CODE = 2;
 
 // 依次执行的脚本（相对本文件）
-const STEPS = ['downloadFiles.js', 'handle-prices.js', 'handle-buildings.js', 'handle-civilization.js', 'handle-market.js', 'handle-language.js'];
+const STEPS = ['downloadFiles.js', 'handle-paint.js', 'handle-prices.js', 'handle-buildings.js', 'handle-civilization.js', 'handle-market.js', 'handle-language.js'];
 
 function runScript(script, allowedExitCodes = []) {
   const scriptPath = path.join(__dirname, script);

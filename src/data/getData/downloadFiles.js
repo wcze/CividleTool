@@ -44,6 +44,14 @@ const FILES = [
         output: './.temp/UpgradeDefinitions.js'
     },
     {
+        url: 'src/scripts/ui/GalleryPaintingImages.ts',
+        output: './.temp/GalleryPaintingImages.js'
+    },
+    {
+        url: 'shared/definitions/GalleryPaintings.ts',
+        output: './.temp/GalleryPaintings.js'
+    },
+    {
         url: 'shared/languages/zh-CN.ts',
         output: './.temp/languages-zh-CN.js'
     },
@@ -172,6 +180,12 @@ function rawRequest(url, proxy, redirectCount = 0) {
                 reject(new Error(`HTTP ${statusCode}`));
                 return;
             }
+            const expectedLength = Number(headers['content-length']);
+            const actualLength = Buffer.byteLength(body, 'utf8');
+            if (Number.isFinite(expectedLength) && actualLength !== expectedLength) {
+                reject(new Error(`响应内容不完整 (${actualLength}/${expectedLength} bytes)`));
+                return;
+            }
             resolve(body);
         };
 
@@ -190,7 +204,7 @@ function rawRequest(url, proxy, redirectCount = 0) {
 }
 
 // 下载单个文件（带重试，自动走系统代理）
-function downloadFile(url, retries = CONFIG.retries) {
+function downloadFile(url, retries = CONFIG.retries, validate) {
     const proxy = getSystemProxy();
     if (proxy) {
         console.log(`  🌐 检测到系统代理: ${proxy.host}:${proxy.port}，将经代理下载`);
@@ -201,6 +215,9 @@ function downloadFile(url, retries = CONFIG.retries) {
             console.log(`  尝试 ${attempt}/${retries}...`);
             try {
                 const data = await rawRequest(url, proxy);
+                if (validate && !validate(data)) {
+                    throw new Error('下载内容不完整或格式无效');
+                }
                 resolve(data);
             } catch (error) {
                 if (attempt < retries) {
@@ -216,6 +233,16 @@ function downloadFile(url, retries = CONFIG.retries) {
 
         attemptDownload(1).catch(reject);
     });
+}
+
+function isCompleteSource(content, file) {
+    if (file.raw) return true;
+    const languageMatch = file.output.match(/languages-(zh-CN|en)\.js$/);
+    if (!languageMatch) return true;
+
+    const variableName = languageMatch[1] === 'zh-CN' ? 'ZH_CN' : 'EN';
+    return new RegExp(`const\\s+${variableName}\\s*=\\s*\\{`).test(content)
+        && /\}\s*;?\s*$/.test(content);
 }
 
 // ============ 工具函数 ============
@@ -341,7 +368,7 @@ async function main() {
 
         try {
             // 下载
-            const tsContent = await downloadFile(fullUrl);
+            const tsContent = await downloadFile(fullUrl, CONFIG.retries, (content) => isCompleteSource(content, file));
             console.log(`  ✅ 下载完成 (${(tsContent.length / 1024).toFixed(2)} KB)`);
 
             // 版本未变化时不覆盖 version.json，也不执行后续下载和同步时间更新。

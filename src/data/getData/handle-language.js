@@ -21,6 +21,12 @@ const VAR_NAME = { zh: 'ZH_CN', en: 'EN' };
 
 // 提取并解析对象字面量：const ZH_CN = { ... };
 function parseObject(content) {
+  if (!/const\s+(ZH_CN|EN)\s*=\s*\{/.test(content)) {
+    throw new Error('未找到语言对象字面量');
+  }
+  if (!/\}\s*;?\s*$/.test(content)) {
+    throw new Error('语言源文件不完整，文件末尾可能被截断；请重新下载后再试');
+  }
   const m = content.match(/const\s+(ZH_CN|EN)\s*=\s*(\{[\s\S]*\})\s*;?\s*$/);
   if (!m) throw new Error('未找到语言对象字面量');
   // 下载文件是可信的本地数据，使用 eval 解析为对象
