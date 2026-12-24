@@ -1,4 +1,9 @@
+import planner from './planner.zh.js'
+import stock from './stock.zh.js'
+
 export default {
+  planner,
+  stock,
   nav: {
     home: '首页',
     openMenu: '打开菜单',
@@ -55,6 +60,14 @@ export default {
     CalcExtraGreatPerson: {
       name: '伟人所需帝国价值',
       description: '计算第 N 个重生额外伟人所需要的帝国价值'
+    },
+    GreatPersonPlanner: {
+      name: '伟人分配器',
+      description: '导入存档，按加成目标优化伟人本体、时代智慧和永恒智慧的碎片分配'
+    },
+    StockForecast: {
+      name: '库存与补货预测',
+      description: '对比多份存档，估算生产和施工用量、物资耗尽时间与建议补货量'
     },
     CalcWarehouseRatio: {
       name: '产建仓库配比计算器',

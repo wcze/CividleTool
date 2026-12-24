@@ -1,4 +1,9 @@
+import planner from './planner.en.js'
+import stock from './stock.en.js'
+
 export default {
+  planner,
+  stock,
   nav: {
     home: 'Home',
     openMenu: 'Open menu',
@@ -55,6 +60,14 @@ export default {
     CalcExtraGreatPerson: {
       name: 'Great Person Empire Value',
       description: 'Calculate the empire value needed for the Nth rebirth extra Great Person'
+    },
+    GreatPersonPlanner: {
+      name: 'Great Person Planner',
+      description: 'Load a save to allocate shards across permanent Great People, Age Wisdom and Timeless Wisdom.'
+    },
+    StockForecast: {
+      name: 'Stock Forecast',
+      description: 'Compare saves to forecast production and construction needs, stockouts and restock quantities.'
     },
     CalcWarehouseRatio: {
       name: 'Producer/Warehouse Ratio Calculator',
