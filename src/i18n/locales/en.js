@@ -1,4 +1,7 @@
+import planner from './planner.en.js'
+
 export default {
+  planner,
   nav: {
     home: 'Home',
     openMenu: 'Open menu',
@@ -55,6 +58,10 @@ export default {
     CalcExtraGreatPerson: {
       name: 'Great Person Empire Value',
       description: 'Calculate the empire value needed for the Nth rebirth extra Great Person'
+    },
+    GreatPersonPlanner: {
+      name: 'Great Person Planner',
+      description: 'Load a save to allocate shards across permanent Great People, Age Wisdom and Timeless Wisdom.'
     },
     CalcWarehouseRatio: {
       name: 'Producer/Warehouse Ratio Calculator',

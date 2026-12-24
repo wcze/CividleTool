@@ -1,0 +1,1439 @@
+{
+  "build": 1022,
+  "ages": [
+    "BronzeAge",
+    "IronAge",
+    "ClassicalAge",
+    "MiddleAge",
+    "RenaissanceAge",
+    "IndustrialAge",
+    "WorldWarAge",
+    "ColdWarAge",
+    "InformationAge"
+  ],
+  "people": {
+    "Hammurabi": {
+      "a": 0,
+      "t": 0,
+      "m": 1.0,
+      "b": [
+        "House",
+        "Hut"
+      ],
+      "eff": "output"
+    },
+    "RamessesII": {
+      "a": 0,
+      "t": 0,
+      "m": 1.0,
+      "eff": "builder"
+    },
+    "TangOfShang": {
+      "a": 0,
+      "t": 0,
+      "m": 0.5,
+      "eff": "sci",
+      "sci": [
+        0,
+        1
+      ]
+    },
+    "Hatshepsut": {
+      "a": 0,
+      "t": 0,
+      "m": 1.0,
+      "b": [
+        "Aqueduct",
+        "Brickworks"
+      ],
+      "eff": "output"
+    },
+    "SargonOfAkkad": {
+      "a": 0,
+      "t": 0,
+      "m": 1.0,
+      "b": [
+        "LoggingCamp",
+        "LumberMill"
+      ],
+      "eff": "output"
+    },
+    "Narmer": {
+      "a": 0,
+      "t": 3,
+      "m": 1.0
+    },
+    "Agamemnon": {
+      "a": 1,
+      "t": 0,
+      "m": 1.0,
+      "b": [
+        "StoneQuarry",
+        "Marbleworks"
+      ],
+      "eff": "output"
+    },
+    "DukeOfZhou": {
+      "a": 1,
+      "t": 0,
+      "m": 1.0,
+      "b": [
+        "CopperMiningCamp",
+        "Blacksmith"
+      ],
+      "eff": "output"
+    },
+    "Dido": {
+      "a": 1,
+      "t": 0,
+      "m": 1.0,
+      "b": [
+        "DairyFarm",
+        "PoultryFarm"
+      ],
+      "eff": "output"
+    },
+    "Zoroaster": {
+      "a": 1,
+      "t": 0,
+      "m": 1.0,
+      "b": [
+        "CottonPlantation",
+        "CottonMill"
+      ],
+      "eff": "output"
+    },
+    "Samsuiluna": {
+      "a": 1,
+      "t": 0,
+      "c": "Babylon",
+      "m": 2.0,
+      "b": [
+        "Marbleworks"
+      ],
+      "eff": "output"
+    },
+    "KingDavid": {
+      "a": 1,
+      "t": 3,
+      "m": 1.0
+    },
+    "Aeschylus": {
+      "a": 2,
+      "t": 0,
+      "m": 1.0,
+      "b": [
+        "FlourMill",
+        "Bakery"
+      ],
+      "eff": "output"
+    },
+    "Ashurbanipal": {
+      "a": 2,
+      "t": 0,
+      "m": 1.0,
+      "b": [
+        "Sandpit",
+        "Glassworks"
+      ],
+      "eff": "output"
+    },
+    "NebuchadnezzarII": {
+      "a": 2,
+      "t": 0,
+      "m": 1.0,
+      "b": [
+        "WheatFarm",
+        "Brewery"
+      ],
+      "eff": "output"
+    },
+    "Herodotus": {
+      "a": 2,
+      "t": 0,
+      "m": 1.0,
+      "b": [
+        "PaperMaker",
+        "MusiciansGuild"
+      ],
+      "eff": "output"
+    },
+    "CyrusII": {
+      "a": 2,
+      "t": 0,
+      "m": 1.0,
+      "b": [
+        "IronMiningCamp",
+        "IronForge"
+      ],
+      "eff": "output"
+    },
+    "Socrates": {
+      "a": 2,
+      "t": 0,
+      "m": 1.0,
+      "eff": "sci",
+      "sci": [
+        1,
+        0
+      ]
+    },
+    "Aristophanes": {
+      "a": 2,
+      "t": 0,
+      "m": 1.0,
+      "eff": "happy"
+    },
+    "Confucius": {
+      "a": 2,
+      "t": 0,
+      "m": 1.0,
+      "eff": "conditional"
+    },
+    "Homer": {
+      "a": 2,
+      "t": 0,
+      "m": 1.0,
+      "b": [
+        "Stable",
+        "PoetrySchool"
+      ],
+      "eff": "output"
+    },
+    "HannoTheNavigator": {
+      "a": 2,
+      "t": 0,
+      "c": "Carthaginian",
+      "m": 1.0,
+      "eff": "transport"
+    },
+    "Hannibal": {
+      "a": 2,
+      "t": 0,
+      "c": "Carthaginian",
+      "m": 1.0,
+      "b": [
+        "SiegeWorkshop",
+        "SwordForge"
+      ],
+      "eff": "output"
+    },
+    "Aristotle": {
+      "a": 2,
+      "t": 0,
+      "c": "Athens",
+      "m": 2.0,
+      "b": [
+        "Library"
+      ],
+      "eff": "output"
+    },
+    "JuliusCaesar": {
+      "a": 2,
+      "t": 0,
+      "c": "Rome",
+      "day": "07-12",
+      "m": 2.0,
+      "b": [
+        "GoldMiningCamp"
+      ],
+      "eff": "output"
+    },
+    "Archimedes": {
+      "a": 2,
+      "t": 0,
+      "m": 1.0,
+      "b": [
+        "Caravansary",
+        "Warehouse"
+      ],
+      "eff": "output"
+    },
+    "EmperorWuOfHan": {
+      "a": 2,
+      "t": 0,
+      "c": "Beijing",
+      "day": "07-14",
+      "m": 2.0,
+      "b": [
+        "Caravansary"
+      ],
+      "eff": "output"
+    },
+    "QinShiHuang": {
+      "a": 2,
+      "t": 0,
+      "m": 1.0,
+      "b": [
+        "ChariotWorkshop",
+        "Armory"
+      ],
+      "eff": "output"
+    },
+    "Cleopatra": {
+      "a": 2,
+      "t": 0,
+      "c": "Memphis",
+      "m": 2.0,
+      "b": [
+        "Shrine"
+      ],
+      "eff": "output"
+    },
+    "Zenobia": {
+      "a": 2,
+      "t": 4,
+      "m": 1.0,
+      "b": [
+        "Petra"
+      ]
+    },
+    "Plato": {
+      "a": 2,
+      "t": 1,
+      "m": 1.0
+    },
+    "AshokaTheGreat": {
+      "a": 2,
+      "t": 2,
+      "m": 1.0
+    },
+    "Laozi": {
+      "a": 2,
+      "t": 3,
+      "m": 1.0
+    },
+    "Justinian": {
+      "a": 3,
+      "t": 0,
+      "m": 1.0,
+      "b": [
+        "FurnitureWorkshop",
+        "GarmentWorkshop"
+      ],
+      "eff": "output"
+    },
+    "IsidoreOfMiletus": {
+      "a": 3,
+      "t": 0,
+      "m": 2.0,
+      "eff": "builder"
+    },
+    "Charlemagne": {
+      "a": 3,
+      "t": 0,
+      "day": "04-02",
+      "m": 1.0,
+      "b": [
+        "SwordForge",
+        "KnightCamp"
+      ],
+      "eff": "output"
+    },
+    "HarunAlRashid": {
+      "a": 3,
+      "t": 0,
+      "m": 1.0,
+      "b": [
+        "CheeseMaker",
+        "Mosque"
+      ],
+      "eff": "output"
+    },
+    "WuZetian": {
+      "a": 3,
+      "t": 0,
+      "day": "02-17",
+      "m": 1.0,
+      "eff": "transport"
+    },
+    "Xuanzang": {
+      "a": 3,
+      "t": 0,
+      "m": 1.0,
+      "b": [
+        "Library",
+        "Pagoda"
+      ],
+      "eff": "output"
+    },
+    "Rurik": {
+      "a": 3,
+      "t": 0,
+      "m": 2.0,
+      "eff": "happy"
+    },
+    "Fibonacci": {
+      "a": 3,
+      "t": 0,
+      "m": 1.0,
+      "eff": "sci",
+      "sci": [
+        1,
+        0.5
+      ]
+    },
+    "Saladin": {
+      "a": 3,
+      "t": 1,
+      "m": 1.0
+    },
+    "MarcoPolo": {
+      "a": 3,
+      "t": 2,
+      "m": 1.0
+    },
+    "GenghisKhan": {
+      "a": 3,
+      "t": 3,
+      "m": 1.0
+    },
+    "RembrandtVanRijn": {
+      "a": 4,
+      "t": 0,
+      "c": "Dutch",
+      "day": "07-15",
+      "m": 2.0,
+      "b": [
+        "PaintersGuild"
+      ],
+      "eff": "output"
+    },
+    "LeonardoDaVinci": {
+      "a": 4,
+      "t": 0,
+      "day": "04-15",
+      "m": 1.0,
+      "b": [
+        "PaintersGuild",
+        "University"
+      ],
+      "eff": "output"
+    },
+    "JohannesKepler": {
+      "a": 4,
+      "t": 0,
+      "day": "12-27",
+      "m": 1.0,
+      "b": [
+        "Shrine",
+        "LensWorkshop"
+      ],
+      "eff": "output"
+    },
+    "AntonieVanLeeuwenhoek": {
+      "a": 4,
+      "t": 0,
+      "c": "Dutch",
+      "day": "10-24",
+      "m": 2.0,
+      "b": [
+        "LensWorkshop"
+      ],
+      "eff": "output"
+    },
+    "GalileoGalilei": {
+      "a": 4,
+      "t": 0,
+      "day": "02-15",
+      "m": 1.0,
+      "eff": "sci",
+      "sci": [
+        0,
+        1
+      ]
+    },
+    "MartinLuther": {
+      "a": 4,
+      "t": 0,
+      "day": "11-10",
+      "m": 1.0,
+      "b": [
+        "Church",
+        "School"
+      ],
+      "eff": "output"
+    },
+    "OdaNobunaga": {
+      "a": 4,
+      "t": 0,
+      "c": "Kyoto",
+      "day": "06-23",
+      "m": 2.0,
+      "b": [
+        "FrigateBuilder"
+      ],
+      "eff": "output"
+    },
+    "WilliamShakespeare": {
+      "a": 4,
+      "t": 0,
+      "day": "04-23",
+      "m": 1.0,
+      "b": [
+        "WritersGuild",
+        "ActorsGuild"
+      ],
+      "eff": "output"
+    },
+    "ReneDescartes": {
+      "a": 4,
+      "t": 0,
+      "day": "03-31",
+      "m": 2.0,
+      "b": [
+        "School"
+      ],
+      "eff": "output"
+    },
+    "ZhengHe": {
+      "a": 4,
+      "t": 0,
+      "m": 1.0,
+      "b": [
+        "CaravelBuilder",
+        "GalleonBuilder"
+      ],
+      "eff": "output"
+    },
+    "CosimoDeMedici": {
+      "a": 4,
+      "t": 0,
+      "day": "09-27",
+      "m": 1.0,
+      "b": [
+        "GoldMiningCamp",
+        "CoinMint"
+      ],
+      "eff": "output"
+    },
+    "IsaacNewton": {
+      "a": 4,
+      "t": 0,
+      "day": "01-04",
+      "m": 2.0,
+      "eff": "conditional"
+    },
+    "GeorgiusAgricola": {
+      "a": 4,
+      "t": 0,
+      "day": "03-24",
+      "m": 1.0,
+      "b": [
+        "SiegeWorkshop",
+        "CoalMine"
+      ],
+      "eff": "output"
+    },
+    "Voltaire": {
+      "a": 4,
+      "t": 0,
+      "c": "French",
+      "day": "11-21",
+      "m": 2.0,
+      "b": [
+        "Museum"
+      ],
+      "eff": "output"
+    },
+    "Michelangelo": {
+      "a": 4,
+      "t": 1,
+      "day": "03-06",
+      "m": 1.0
+    },
+    "JohannesGutenberg": {
+      "a": 4,
+      "t": 2,
+      "m": 1.0
+    },
+    "ThomasGresham": {
+      "a": 4,
+      "t": 0,
+      "c": "English",
+      "m": 2.0,
+      "b": [
+        "BondMarket"
+      ],
+      "eff": "output"
+    },
+    "SuleimanI": {
+      "a": 4,
+      "t": 0,
+      "c": "Ottoman",
+      "day": "11-06",
+      "m": 2.0,
+      "b": [
+        "Bank"
+      ],
+      "eff": "output"
+    },
+    "ChristopherColumbus": {
+      "a": 4,
+      "t": 3,
+      "m": 1.0
+    },
+    "JamesWatt": {
+      "a": 5,
+      "t": 0,
+      "day": "01-30",
+      "m": 1.0,
+      "b": [
+        "Steamworks",
+        "DynamiteWorkshop"
+      ],
+      "eff": "output"
+    },
+    "VincentVanGogh": {
+      "a": 5,
+      "t": 0,
+      "c": "Dutch",
+      "day": "03-30",
+      "m": 2.0,
+      "b": [
+        "WindTurbine"
+      ],
+      "eff": "output"
+    },
+    "IsambardKingdomBrunel": {
+      "a": 5,
+      "t": 0,
+      "day": "04-09",
+      "m": 1.0,
+      "b": [
+        "FrigateBuilder",
+        "ConcretePlant"
+      ],
+      "eff": "output"
+    },
+    "GeorgeWashington": {
+      "a": 5,
+      "t": 0,
+      "c": "NewYork",
+      "day": "02-22",
+      "m": 2.0,
+      "b": [
+        "Parliament"
+      ],
+      "eff": "output"
+    },
+    "LouisSullivan": {
+      "a": 5,
+      "t": 0,
+      "day": "09-03",
+      "m": 3.0,
+      "eff": "builder"
+    },
+    "KarlMarx": {
+      "a": 5,
+      "t": 0,
+      "day": "05-05",
+      "m": 1.0,
+      "b": [
+        "Courthouse",
+        "Parliament"
+      ],
+      "eff": "output"
+    },
+    "AdaLovelace": {
+      "a": 5,
+      "t": 0,
+      "day": "12-10",
+      "m": 1.0,
+      "b": [
+        "PrintingHouse",
+        "Museum"
+      ],
+      "eff": "output"
+    },
+    "NapoleonBonaparte": {
+      "a": 5,
+      "t": 0,
+      "day": "08-15",
+      "m": 1.0,
+      "b": [
+        "CannonWorkshop",
+        "GunpowderMill"
+      ],
+      "eff": "output"
+    },
+    "CharlesDarwin": {
+      "a": 5,
+      "t": 0,
+      "day": "02-12",
+      "m": 2.0,
+      "eff": "sci",
+      "sci": [
+        1,
+        0
+      ]
+    },
+    "CarlFriedrichGauss": {
+      "a": 5,
+      "t": 0,
+      "day": "04-30",
+      "m": 1.0,
+      "eff": "sci",
+      "sci": [
+        1.5,
+        0.5
+      ]
+    },
+    "FlorenceNightingale": {
+      "a": 5,
+      "t": 0,
+      "day": "05-12",
+      "m": 3.0,
+      "eff": "happy"
+    },
+    "JPMorgan": {
+      "a": 5,
+      "t": 0,
+      "day": "04-17",
+      "m": 1.0,
+      "b": [
+        "BondMarket",
+        "RifleFactory"
+      ],
+      "eff": "output"
+    },
+    "AndrewCarnegie": {
+      "a": 5,
+      "t": 0,
+      "day": "11-25",
+      "m": 1.0,
+      "b": [
+        "Bank",
+        "SteelMill"
+      ],
+      "eff": "output"
+    },
+    "AkbarTheGreat": {
+      "a": 5,
+      "t": 4,
+      "c": "Indian",
+      "day": "10-15",
+      "m": 1.0,
+      "b": [
+        "RedFort"
+      ]
+    },
+    "ThomasEdison": {
+      "a": 5,
+      "t": 1,
+      "day": "02-11",
+      "m": 1.0
+    },
+    "AdamSmith": {
+      "a": 5,
+      "t": 2,
+      "m": 1.0
+    },
+    "MichaelFaraday": {
+      "a": 5,
+      "t": 3,
+      "day": "09-22",
+      "m": 1.0
+    },
+    "Beethoven": {
+      "a": 5,
+      "t": 4,
+      "c": "German",
+      "m": 1.0,
+      "b": [
+        "CologneCathedral"
+      ]
+    },
+    "Tchaikovsky": {
+      "a": 5,
+      "t": 4,
+      "c": "Russian",
+      "day": "05-07",
+      "m": 1.0,
+      "b": [
+        "Hermitage"
+      ]
+    },
+    "JohnDRockefeller": {
+      "a": 6,
+      "t": 0,
+      "day": "07-08",
+      "m": 1.0,
+      "b": [
+        "OilWell",
+        "StockExchange"
+      ],
+      "eff": "output"
+    },
+    "RudolfDiesel": {
+      "a": 6,
+      "t": 0,
+      "day": "03-18",
+      "m": 1.0,
+      "b": [
+        "OilRefinery",
+        "LocomotiveFactory"
+      ],
+      "eff": "output"
+    },
+    "PierreDeCoubertin": {
+      "a": 6,
+      "t": 0,
+      "day": "01-01",
+      "m": 1.0,
+      "b": [
+        "PublishingHouse",
+        "Stadium"
+      ],
+      "eff": "output"
+    },
+    "CharlesParsons": {
+      "a": 6,
+      "t": 0,
+      "day": "06-13",
+      "m": 1.0,
+      "b": [
+        "CoalPowerPlant",
+        "IroncladBuilder"
+      ],
+      "eff": "output"
+    },
+    "RichardJordanGatling": {
+      "a": 6,
+      "t": 0,
+      "day": "09-12",
+      "m": 1.0,
+      "b": [
+        "GatlingGunFactory",
+        "TankFactory"
+      ],
+      "eff": "output"
+    },
+    "JosephPulitzer": {
+      "a": 6,
+      "t": 0,
+      "day": "04-10",
+      "m": 1.0,
+      "b": [
+        "MagazinePublisher",
+        "Pizzeria"
+      ],
+      "eff": "output"
+    },
+    "CharlesMartinHall": {
+      "a": 6,
+      "t": 0,
+      "day": "12-06",
+      "m": 1.0,
+      "b": [
+        "NaturalGasWell",
+        "AluminumSmelter"
+      ],
+      "eff": "output"
+    },
+    "MarieCurie": {
+      "a": 6,
+      "t": 0,
+      "day": "11-07",
+      "m": 1.0,
+      "b": [
+        "CableFactory",
+        "UraniumMine"
+      ],
+      "eff": "output"
+    },
+    "AlbertEinstein": {
+      "a": 6,
+      "t": 0,
+      "day": "03-14",
+      "m": 2.0,
+      "b": [
+        "ResearchLab"
+      ],
+      "eff": "output"
+    },
+    "AlanTuring": {
+      "a": 6,
+      "t": 0,
+      "day": "06-23",
+      "m": 2.0,
+      "eff": "sci",
+      "sci": [
+        0,
+        1
+      ]
+    },
+    "NielsBohr": {
+      "a": 6,
+      "t": 0,
+      "day": "10-07",
+      "m": 3.0,
+      "eff": "conditional"
+    },
+    "AmeliaEarhart": {
+      "a": 6,
+      "t": 0,
+      "day": "07-24",
+      "m": 1.0,
+      "b": [
+        "BiplaneFactory",
+        "GasPowerPlant"
+      ],
+      "eff": "output"
+    },
+    "HenryFord": {
+      "a": 6,
+      "t": 0,
+      "day": "07-30",
+      "m": 1.0,
+      "b": [
+        "CarFactory",
+        "PlasticsFactory",
+        "GasPlasticsPlant"
+      ],
+      "eff": "output"
+    },
+    "JosephMonier": {
+      "a": 6,
+      "t": 0,
+      "day": "11-08",
+      "m": 1.0,
+      "b": [
+        "RebarPlant",
+        "ReinforcedConcretePlant"
+      ],
+      "eff": "output"
+    },
+    "OttoVonBismarck": {
+      "a": 6,
+      "t": 0,
+      "c": "German",
+      "day": "04-01",
+      "m": 2.0,
+      "b": [
+        "BattleshipBuilder"
+      ],
+      "eff": "output"
+    },
+    "MahatmaGandhi": {
+      "a": 6,
+      "t": 1,
+      "day": "10-02",
+      "m": 1.0
+    },
+    "PabloPicasso": {
+      "a": 6,
+      "t": 2,
+      "day": "10-25",
+      "m": 1.0
+    },
+    "JohnVonNeumann": {
+      "a": 6,
+      "t": 0,
+      "day": "12-28",
+      "m": 3.0,
+      "eff": "sci",
+      "sci": [
+        1,
+        0
+      ]
+    },
+    "CharlieChaplin": {
+      "a": 6,
+      "t": 0,
+      "day": "04-16",
+      "m": 4.0,
+      "eff": "happy"
+    },
+    "FrankLloydWright": {
+      "a": 6,
+      "t": 0,
+      "day": "06-08",
+      "m": 4.0,
+      "eff": "builder"
+    },
+    "HeitorVillaLobos": {
+      "a": 6,
+      "t": 0,
+      "c": "Brazilian",
+      "day": "03-05",
+      "m": 2.0,
+      "b": [
+        "RadioStation"
+      ],
+      "eff": "output"
+    },
+    "RabindranathTagore": {
+      "a": 6,
+      "t": 0,
+      "c": "Indian",
+      "day": "05-07",
+      "m": 2.0,
+      "b": [
+        "Embassy"
+      ],
+      "eff": "output"
+    },
+    "OskarSchindler": {
+      "a": 6,
+      "t": 3,
+      "day": "04-28",
+      "m": 1.0
+    },
+    "JohnBradfield": {
+      "a": 6,
+      "t": 4,
+      "c": "Australian",
+      "day": "12-26",
+      "m": 1.0,
+      "b": [
+        "SydneyHarbourBridge"
+      ]
+    },
+    "JRobertOppenheimer": {
+      "a": 7,
+      "t": 0,
+      "day": "04-22",
+      "m": 1.0,
+      "b": [
+        "UraniumEnrichmentPlant",
+        "AtomicFacility"
+      ],
+      "eff": "output"
+    },
+    "WaltDisney": {
+      "a": 7,
+      "t": 0,
+      "day": "12-05",
+      "m": 1.0,
+      "b": [
+        "MovieStudio",
+        "RadioStation"
+      ],
+      "eff": "output"
+    },
+    "WernherVonBraun": {
+      "a": 7,
+      "t": 0,
+      "day": "03-23",
+      "m": 1.0,
+      "b": [
+        "RocketFactory",
+        "ArtilleryFactory"
+      ],
+      "eff": "output"
+    },
+    "ChesterWNimitz": {
+      "a": 7,
+      "t": 0,
+      "day": "02-24",
+      "m": 1.0,
+      "b": [
+        "BattleshipBuilder",
+        "HydroDam"
+      ],
+      "eff": "output"
+    },
+    "FrankWhittle": {
+      "a": 7,
+      "t": 0,
+      "day": "06-01",
+      "m": 1.0,
+      "b": [
+        "AirplaneFactory",
+        "FighterJetPlant"
+      ],
+      "eff": "output"
+    },
+    "EnricoFermi": {
+      "a": 7,
+      "t": 0,
+      "day": "09-29",
+      "m": 1.0,
+      "b": [
+        "NuclearPowerPlant",
+        "SubmarineYard"
+      ],
+      "eff": "output"
+    },
+    "PhiloFarnsworth": {
+      "a": 7,
+      "t": 0,
+      "day": "08-19",
+      "m": 1.0,
+      "b": [
+        "TVStation",
+        "NuclearMissileSilo"
+      ],
+      "eff": "output"
+    },
+    "TerryFox": {
+      "a": 7,
+      "t": 0,
+      "c": "Canadian",
+      "day": "07-28",
+      "m": 2.0,
+      "b": [
+        "TVStation"
+      ],
+      "eff": "output"
+    },
+    "SergeiKorolev": {
+      "a": 7,
+      "t": 0,
+      "day": "01-12",
+      "m": 1.0,
+      "b": [
+        "SatelliteFactory",
+        "SpacecraftFactory"
+      ],
+      "eff": "output"
+    },
+    "GeorgeCMarshall": {
+      "a": 7,
+      "t": 0,
+      "day": "12-31",
+      "m": 1.0,
+      "b": [
+        "Embassy",
+        "ForexMarket"
+      ],
+      "eff": "output"
+    },
+    "RobertNoyce": {
+      "a": 7,
+      "t": 0,
+      "day": "12-12",
+      "m": 1.0,
+      "b": [
+        "SemiconductorFab",
+        "SiliconSmelter"
+      ],
+      "eff": "output"
+    },
+    "FriedrichHayek": {
+      "a": 7,
+      "t": 0,
+      "day": "05-08",
+      "m": 1.0,
+      "b": [
+        "SwissBank"
+      ],
+      "eff": "onlyOutput"
+    },
+    "AndreyKolmogorov": {
+      "a": 7,
+      "t": 0,
+      "c": "Russian",
+      "day": "04-25",
+      "m": 1.0,
+      "b": [
+        "SatelliteFactory",
+        "Cosmodrome"
+      ],
+      "eff": "output"
+    },
+    "PaulSamuelson": {
+      "a": 7,
+      "t": 0,
+      "day": "05-15",
+      "m": 1.0,
+      "eff": "bank"
+    },
+    "JamesWatson": {
+      "a": 7,
+      "t": 0,
+      "day": "04-06",
+      "m": 4.0,
+      "eff": "sci",
+      "sci": [
+        1,
+        0
+      ]
+    },
+    "RichardFeynman": {
+      "a": 7,
+      "t": 0,
+      "day": "05-11",
+      "m": 4.0,
+      "eff": "conditional"
+    },
+    "LinusPauling": {
+      "a": 7,
+      "t": 0,
+      "day": "02-28",
+      "m": 3.0,
+      "eff": "sci",
+      "sci": [
+        0,
+        1
+      ]
+    },
+    "IMPei": {
+      "a": 7,
+      "t": 0,
+      "day": "04-26",
+      "m": 5.0,
+      "eff": "builder"
+    },
+    "BobHope": {
+      "a": 7,
+      "t": 0,
+      "day": "05-29",
+      "m": 5.0,
+      "eff": "happy"
+    },
+    "ElvisPresley": {
+      "a": 7,
+      "t": 1,
+      "day": "01-08",
+      "m": 1.0
+    },
+    "YuriGagarin": {
+      "a": 7,
+      "t": 2,
+      "day": "03-09",
+      "m": 1.0
+    },
+    "NeilArmstrong": {
+      "a": 7,
+      "t": 3,
+      "day": "08-05",
+      "m": 1.0
+    },
+    "Pele": {
+      "a": 7,
+      "t": 4,
+      "c": "Brazilian",
+      "day": "10-23",
+      "m": 1.0,
+      "b": [
+        "ItaipuDam"
+      ]
+    },
+    "TimBernersLee": {
+      "a": 8,
+      "t": 0,
+      "day": "06-08",
+      "m": 1.0,
+      "b": [
+        "InternetServiceProvider",
+        "OpticalFiberPlant"
+      ],
+      "eff": "output"
+    },
+    "GordonMoore": {
+      "a": 8,
+      "t": 0,
+      "day": "01-03",
+      "m": 1.0,
+      "b": [
+        "ComputerFactory",
+        "SupercomputerLab"
+      ],
+      "eff": "output"
+    },
+    "DennisRitchie": {
+      "a": 8,
+      "t": 0,
+      "day": "09-09",
+      "m": 1.0,
+      "b": [
+        "SoftwareCompany",
+        "MaglevFactory"
+      ],
+      "eff": "output"
+    },
+    "HymanGRickover": {
+      "a": 8,
+      "t": 0,
+      "day": "01-27",
+      "m": 1.0,
+      "b": [
+        "AircraftCarrierYard",
+        "NuclearSubmarineYard"
+      ],
+      "eff": "output"
+    },
+    "HarryMarkowitz": {
+      "a": 8,
+      "t": 0,
+      "day": "08-24",
+      "m": 1.0,
+      "b": [
+        "MutualFund",
+        "HedgeFund"
+      ],
+      "eff": "output"
+    },
+    "JohnCarmack": {
+      "a": 8,
+      "t": 0,
+      "day": "08-20",
+      "m": 1.0,
+      "b": [
+        "ComputerLab",
+        "CivOasis"
+      ],
+      "eff": "output"
+    },
+    "SatoshiNakamoto": {
+      "a": 8,
+      "t": 0,
+      "m": 1.0,
+      "b": [
+        "CivTok",
+        "BitcoinMiner"
+      ],
+      "eff": "output"
+    },
+    "CarlSagan": {
+      "a": 8,
+      "t": 0,
+      "day": "11-09",
+      "m": 1.0,
+      "b": [
+        "SpaceCenter",
+        "Peacekeeper"
+      ],
+      "eff": "output"
+    },
+    "JohnMcCarthy": {
+      "a": 8,
+      "t": 0,
+      "day": "09-04",
+      "m": 1.0,
+      "b": [
+        "CivGPT",
+        "RobocarFactory"
+      ],
+      "eff": "output"
+    },
+    "BrianSchmidt": {
+      "a": 8,
+      "t": 0,
+      "c": "Australian",
+      "day": "02-24",
+      "m": 1.0,
+      "b": [
+        "FusionFuelPlant",
+        "FusionPowerPlant"
+      ],
+      "eff": "output"
+    },
+    "StephenHawking": {
+      "a": 8,
+      "t": 1,
+      "day": "01-08",
+      "m": 1.0
+    },
+    "ZahaHadid": {
+      "a": 8,
+      "t": 0,
+      "day": "10-31",
+      "m": 6.0,
+      "eff": "builder"
+    },
+    "PeterHiggs": {
+      "a": 8,
+      "t": 0,
+      "day": "05-29",
+      "m": 5.0,
+      "eff": "sci",
+      "sci": [
+        1,
+        0
+      ]
+    },
+    "GabrielGarciaMarquez": {
+      "a": 8,
+      "t": 0,
+      "day": "03-06",
+      "m": 6.0,
+      "eff": "happy"
+    },
+    "MaryamMirzakhani": {
+      "a": 8,
+      "t": 0,
+      "day": "05-12",
+      "m": 4.0,
+      "eff": "sci",
+      "sci": [
+        0,
+        1
+      ]
+    },
+    "SidMeier": {
+      "a": 8,
+      "t": 3,
+      "day": "02-24",
+      "m": 1.0
+    },
+    "WilliamShepherd": {
+      "a": 8,
+      "t": 4,
+      "day": "07-26",
+      "m": 1.0,
+      "b": [
+        "InternationalSpaceStation",
+        "TiangongSpaceStation"
+      ]
+    },
+    "LeeKuanYew": {
+      "a": 8,
+      "t": 4,
+      "day": "09-16",
+      "m": 1.0,
+      "b": [
+        "MarinaBaySands"
+      ]
+    },
+    "EmmanuelleCharpentier": {
+      "a": 8,
+      "t": 4,
+      "day": "12-11",
+      "m": 1.0,
+      "b": [
+        "PalmJumeirah"
+      ]
+    },
+    "DanAlderson": {
+      "a": 8,
+      "t": 4,
+      "m": 1.0,
+      "b": [
+        "AldersonDisk",
+        "ONeillCylinder"
+      ]
+    },
+    "FreemanDyson": {
+      "a": 8,
+      "t": 4,
+      "day": "12-15",
+      "m": 1.0,
+      "b": [
+        "DysonSphere",
+        "StellarEngine"
+      ]
+    },
+    "VeraRubin": {
+      "a": 8,
+      "t": 4,
+      "day": "07-23",
+      "m": 1.0,
+      "b": [
+        "MatrioshkaBrain"
+      ]
+    },
+    "GeoffreyHinton": {
+      "a": 8,
+      "t": 4,
+      "c": "Canadian",
+      "day": "12-06",
+      "m": 1.0,
+      "b": [
+        "Habitat67"
+      ]
+    }
+  }
+}

@@ -95,7 +95,7 @@
 <script setup>
 import iconUrl from '@/assets/icon.webp'
 import gameCover from '@/assets/background.jpg'
-import { computed } from 'vue'
+import { computed, defineAsyncComponent } from 'vue'
 import { useRouter, useRoute } from 'vue-router'
 import ToolContainer from '../components/ToolContainer.vue'
 import CalcBuildingsUpgrade from './tools/CalcBuildingsUpgrade.vue'
@@ -116,6 +116,7 @@ const tools = computed(() => getTools())
 const componentsMap = {
     'CalcBuildingsUpgrade': CalcBuildingsUpgrade,
     'CalcExtraGreatPerson': CalcExtraGreatPerson,
+    'GreatPersonPlanner': defineAsyncComponent(() => import('./tools/GreatPersonPlanner.vue')),
     'CalcWarehouseRatio': CalcWarehouseRatio,
     'FreeCivilization': FreeCivilization,
     'MarketQuery': MarketQuery,

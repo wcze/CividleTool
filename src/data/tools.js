@@ -16,6 +16,11 @@ export function getTools() {
       description: t('tools.CalcExtraGreatPerson.description')
     },
     {
+      id: 'GreatPersonPlanner',
+      name: t('tools.GreatPersonPlanner.name'),
+      description: t('tools.GreatPersonPlanner.description')
+    },
+    {
       id: 'CalcWarehouseRatio',
       name: t('tools.CalcWarehouseRatio.name'),
       description: t('tools.CalcWarehouseRatio.description')
