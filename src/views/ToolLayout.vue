@@ -117,6 +117,7 @@ const componentsMap = {
     'CalcBuildingsUpgrade': CalcBuildingsUpgrade,
     'CalcExtraGreatPerson': CalcExtraGreatPerson,
     'GreatPersonPlanner': defineAsyncComponent(() => import('./tools/GreatPersonPlanner.vue')),
+    'StockForecast': defineAsyncComponent(() => import('./tools/StockForecast.vue')),
     'CalcWarehouseRatio': CalcWarehouseRatio,
     'FreeCivilization': FreeCivilization,
     'MarketQuery': MarketQuery,
